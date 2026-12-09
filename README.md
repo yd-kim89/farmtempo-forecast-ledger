@@ -1,0 +1,71 @@
+# 팜템포 예측 봉인 기록 (FarmTempo forecast seal)
+
+팜템포(FarmTempo)가 매일 내는 농산물 가격 예측을 **결과가 나오기 전에** 봉인해 두는 공개 저장소입니다.
+예측을 낸 뒤 결과를 보고 고칠 수 없다는 것을 누구나 직접 확인할 수 있게 하려고 만들었습니다.
+
+- 시작: 2026-12-10 (그 전 예측은 이 저장소로는 증명하지 않습니다)
+- 운영: (주)아그리와이앤디 · https://farmtempo.com
+
+## 어떻게 봉인하나
+
+1. 예측이 나오면(월~토 오전) 새로 붙은 예측 줄을 파일로 묶고 sha256 해시를 계산합니다.
+2. 해시 목록(`seals/YYYY/MM/DD/HHMM/manifest.json`)을 **바로** 이 저장소에 올립니다. 예측 숫자는 아직 올리지 않습니다.
+3. 같은 목록을 [OpenTimestamps](https://opentimestamps.org)에 맡겨 비트코인 블록에 시각을 새깁니다(`manifest.json.ots`).
+4. 각 manifest 에는 바로 앞 manifest 의 해시가 들어 있어, 중간 기록을 빼거나 바꾸면 사슬이 끊깁니다(`chain.txt`).
+5. 그 묶음의 **과녁일이 모두 지나면** 예측 본문(`preds/…/*.csv`)을 같은 경로로 공개합니다.
+
+공개된 본문의 해시가 봉인 당시 해시와 같으면, 그 예측은 봉인 시각 이전에 이미 있었던 것입니다.
+
+## 직접 확인하는 법
+
+```bash
+git clone https://github.com/yd-kim89/farmtempo-forecast-ledger
+cd farmtempo-forecast-ledger
+python3 verify.py          # 해시 사슬 + 공개 본문 대조, 결과 줄: PASS n / FAIL n
+```
+
+봉인 시각(비트코인) 확인:
+
+```bash
+pip install opentimestamps-client
+ots info   seals/2026/12/10/0940/manifest.json.ots   # 어느 블록에 들어갔는지
+ots verify seals/2026/12/10/0940/manifest.json.ots   # 비트코인 노드가 있으면 완전 검증
+```
+
+또는 https://opentimestamps.org 에 `manifest.json` 과 `.ots` 파일을 끌어다 놓아도 됩니다.
+
+## 시각 정밀도 — 정직하게
+
+| 기록 | 정밀도 | 믿어야 하는 곳 |
+|---|---|---|
+| 이 저장소에 올라간 시각(GitHub) | 분 단위 | GitHub |
+| 비트코인 블록 시각(OpenTimestamps) | 보통 제출 뒤 수 시간 이내 | 아무도 믿지 않아도 됨 |
+
+예측은 월~토 오전(09~12시)에 나옵니다. 1일 앞 예측의 과녁일은 **발행 당일**이라, 비트코인 시각만으로는
+수 시간 차이 안에서만 판단할 수 있습니다(이때는 GitHub 시각을 함께 보세요). 2일 앞 이상 예측은 과녁일이 다음 날 이후라
+비트코인 시각만으로 충분합니다.
+
+## 파일 설명
+
+| 원장 이름 | 내용 |
+|---|---|
+| `screen7d` | 앱 화면 7일 예측(1~7일 앞) |
+| `extraA_*`, `extraB_*` | 검증 중 표시로 공개하는 추가 품목 예측(1~7일 앞) |
+
+주요 칸: `issued_at` 발행 시각(KST) · `origin` 기준일 · `series` 품목 · `h` 며칠 앞 · `target_date` 과녁일 ·
+`base` 기준일 가격(원/kg) · `pred_*`/`pred`/`m12f` 예측값 · `input_sha256` 예측에 쓴 입력 자료 해시.
+
+과녁 가격은 공공 자료(KAMIS 농산물 가격정보, 한국농수산식품유통공사 도매가격)입니다. 예측 성능 계산은 이 공개 자료와
+공개된 예측 본문만으로 누구나 다시 할 수 있습니다.
+
+## 이 저장소가 증명하지 않는 것
+
+- 예측이 **맞는다**는 것. 증명하는 것은 "이 예측을 이 시각 이전에 냈다"는 것뿐입니다.
+- 2026-12-10 이전의 예측.
+- 원장에 적히지 않은 예측(앱에서 보이는 예측은 위 원장에서 나옵니다).
+
+---
+
+FarmTempo publishes daily produce price forecasts. Each batch is hashed and the hash list is pushed here immediately
+and timestamped on Bitcoin via OpenTimestamps; the forecast rows themselves are revealed at the same path once every
+target date in the batch has passed. Run `python3 verify.py` to check the hash chain and revealed files.
