@@ -51,6 +51,7 @@ ots verify seals/2026/12/10/0940/manifest.json.ots   # 비트코인 노드가 �
 |---|---|
 | `screen7d` | 앱 화면 7일 예측(1~7일 앞) |
 | `extraA_*`, `extraB_*` | 검증 중 표시로 공개하는 추가 품목 예측(1~7일 앞) |
+| `decide` | 「살까/기다릴까」 구매 판단(매일 12:35 발행, 7일 뒤 기준 · 파일 이름 decide__issue_날짜.json · 2026-12-11부터) |
 
 주요 칸: `issued_at` 발행 시각(KST) · `origin` 기준일 · `series` 품목 · `h` 며칠 앞 · `target_date` 과녁일 ·
 `base` 기준일 가격(원/kg) · `pred_*`/`pred`/`m12f` 예측값 · `input_sha256` 예측에 쓴 입력 자료 해시.
