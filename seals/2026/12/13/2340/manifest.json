@@ -1,0 +1,21 @@
+{
+ "files": [
+  {
+   "desc": "살까/기다릴까 판단(구매 결정 키트)",
+   "file": "preds/2026/12/13/2340/decide__issue_2026-12-13.json",
+   "issued_at_max": "2026-12-13T12:35:02+09:00",
+   "issued_at_min": "2026-12-13T12:35:02+09:00",
+   "ledger": "decide",
+   "ledger_prefix_changed": false,
+   "rows": 62,
+   "sha256": "bacf5cb3ffd6f7593cfd7b9ce87a629d3f15e7d0c2e315ba7d4ad664bbcff56c",
+   "target_date_max": "2026-12-18",
+   "target_date_min": null
+  }
+ ],
+ "prev_manifest_sha256": "ade2a624cffd056fb8d2348e4db882ce15637fa6907beee1ce676a8331486d94",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2026-12-13T23:40:01+09:00",
+ "server_git_head": "d6b4daad9c9c09c7b588764462a542d89ef5f69b",
+ "version": "seal-v1"
+}
