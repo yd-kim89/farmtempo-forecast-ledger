@@ -70,3 +70,10 @@ ots verify seals/2026/12/10/0940/manifest.json.ots   # 비트코인 노드가 �
 FarmTempo publishes daily produce price forecasts. Each batch is hashed and the hash list is pushed here immediately
 and timestamped on Bitcoin via OpenTimestamps; the forecast rows themselves are revealed at the same path once every
 target date in the batch has passed. Run `python3 verify.py` to check the hash chain and revealed files.
+
+## 얼마나 맞았나 — 채점 (2026-12-15 추가)
+
+- 채점 규칙: [`SCORING.md`](SCORING.md) · 채점기: `score.py`(표준 라이브러리만). 두 파일은 첫 본문 공개 전에 시각을 새겼고(`.ots`) 고치지 않습니다.
+- 정답 가격: `truth/YYYY/MM/DD.csv` — 과녁일 이틀 뒤 밤에 한 번만 기록합니다. 값이 튄 날도 거르지 않습니다.
+- 매일 밤 결과: `scores/latest.txt` · `scores/latest.csv`(직접 돌린 결과와 같아야 합니다).
+- 직전 값(기준일 가격을 그대로 쓴 것)과 비교하고, 예측이 발행되지 않아 성적에서 빠진 날도 함께 셉니다.
