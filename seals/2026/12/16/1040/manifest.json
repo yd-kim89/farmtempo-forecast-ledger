@@ -1,0 +1,33 @@
+{
+ "files": [
+  {
+   "desc": "예측 공개 확대 A — 과일",
+   "file": "preds/2026/12/16/1040/extraA_fruit.csv",
+   "issued_at_max": "2026-12-16T10:22",
+   "issued_at_min": "2026-12-16T10:22",
+   "ledger": "extraA_fruit",
+   "ledger_prefix_changed": false,
+   "rows": 28,
+   "sha256": "defbb3495e6359795b69d815028abe645848ceed178b15b730a83b6b925d821e",
+   "target_date_max": "2026-12-22",
+   "target_date_min": "2026-12-16"
+  },
+  {
+   "desc": "예측 공개 확대 A — 채소 1",
+   "file": "preds/2026/12/16/1040/extraA_veg1.csv",
+   "issued_at_max": "2026-12-16T10:32",
+   "issued_at_min": "2026-12-16T10:32",
+   "ledger": "extraA_veg1",
+   "ledger_prefix_changed": false,
+   "rows": 49,
+   "sha256": "4b1b33cd9b582fb6984120d8b2ec9d6677b637440aa5492542b345532e5b2235",
+   "target_date_max": "2026-12-22",
+   "target_date_min": "2026-12-16"
+  }
+ ],
+ "prev_manifest_sha256": "fe74b2e1bd2526a5863ea81597e802b5ceb9319da408a40f40ff86162d2529d6",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2026-12-16T10:40:01+09:00",
+ "server_git_head": "a98d5b580b13bb806173f6e13845ba3c0b978458",
+ "version": "seal-v1"
+}
