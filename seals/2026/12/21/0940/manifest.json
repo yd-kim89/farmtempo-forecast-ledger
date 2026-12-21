@@ -1,0 +1,33 @@
+{
+ "files": [
+  {
+   "desc": "앱 화면 7일 예측(BEST)",
+   "file": "preds/2026/12/21/0940/screen7d.csv",
+   "issued_at_max": "2026-12-21T09:15",
+   "issued_at_min": "2026-12-21T09:15",
+   "ledger": "screen7d",
+   "ledger_prefix_changed": false,
+   "rows": 182,
+   "sha256": "0ce98a158c47b0d792c4fc7410155e0b8793442bf72691cb7bf98fde64421983",
+   "target_date_max": "2026-12-26",
+   "target_date_min": "2026-12-20"
+  },
+  {
+   "desc": "KREI 정의 1개월 앞 배추·양파(사전등록 d95e29c5, 판정 2028-01-15)",
+   "file": "preds/2026/12/21/0940/long/krei.csv",
+   "issued_at_max": "2026-12-21T08:00",
+   "issued_at_min": "2026-12-21T08:00",
+   "ledger": "krei",
+   "ledger_prefix_changed": false,
+   "rows": 2,
+   "sha256": "00adbf9cf67a826dfc970f1a23e71024265351bf65acc932a8bc0842c07807e2",
+   "target_date_max": "2027-01-31",
+   "target_date_min": "2027-01-31"
+  }
+ ],
+ "prev_manifest_sha256": "e01737d02409c755e21e6e467c2853143e00a26cf44e6505ae5bae2b8e7ade56",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2026-12-21T09:40:01+09:00",
+ "server_git_head": "e088b5945f732d8a7c99746a4f616fd69fd48066",
+ "version": "seal-v1"
+}
