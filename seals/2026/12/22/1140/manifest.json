@@ -1,0 +1,69 @@
+{
+ "files": [
+  {
+   "desc": "예측 공개 확대 A — 채소 2",
+   "file": "preds/2026/12/22/1140/extraA_veg2.csv",
+   "issued_at_max": "2026-12-22T10:42",
+   "issued_at_min": "2026-12-22T10:42",
+   "ledger": "extraA_veg2",
+   "ledger_prefix_changed": false,
+   "rows": 49,
+   "sha256": "d6834b1632b34d6b80f52dd5c4fa4a6ef39d3babd89f40077cf8c7791d32a3a5",
+   "target_date_max": "2026-12-28",
+   "target_date_min": "2026-12-22"
+  },
+  {
+   "desc": "예측 공개 확대 A — 채소 3",
+   "file": "preds/2026/12/22/1140/extraA_veg3.csv",
+   "issued_at_max": "2026-12-22T10:52",
+   "issued_at_min": "2026-12-22T10:52",
+   "ledger": "extraA_veg3",
+   "ledger_prefix_changed": false,
+   "rows": 7,
+   "sha256": "5608d57c7996834827499f34f4243157e26a27abc5c4b8d0a8d9e8625663b3e4",
+   "target_date_max": "2026-12-28",
+   "target_date_min": "2026-12-22"
+  },
+  {
+   "desc": "예측 공개 확대 B — 1",
+   "file": "preds/2026/12/22/1140/extraB_1.csv",
+   "issued_at_max": "2026-12-22T11:14",
+   "issued_at_min": "2026-12-22T11:14",
+   "ledger": "extraB_1",
+   "ledger_prefix_changed": false,
+   "rows": 28,
+   "sha256": "03831069283e5247e4d6299a13256ac1464c205589f87d93f560cf0a87c2d802",
+   "target_date_max": "2026-12-28",
+   "target_date_min": "2026-12-22"
+  },
+  {
+   "desc": "예측 공개 확대 B — 2",
+   "file": "preds/2026/12/22/1140/extraB_2.csv",
+   "issued_at_max": "2026-12-22T11:24",
+   "issued_at_min": "2026-12-22T11:24",
+   "ledger": "extraB_2",
+   "ledger_prefix_changed": false,
+   "rows": 28,
+   "sha256": "3346771195b527e44e006ef990769e99038b39f4ef9a716cb8a411c80336fb54",
+   "target_date_max": "2026-12-28",
+   "target_date_min": "2026-12-22"
+  },
+  {
+   "desc": "순 단위 1~3순 앞(NW4L, 사전등록 046bd64a, 판정 2027-11-15 뒤)",
+   "file": "preds/2026/12/22/1140/long/nw4l.csv",
+   "issued_at_max": null,
+   "issued_at_min": null,
+   "ledger": "nw4l",
+   "ledger_prefix_changed": false,
+   "rows": 138,
+   "sha256": "f0e67c23962303275bef3763506ff44743954cbe67bd9af2257f95afc2a48f1f",
+   "target_date_max": "2027-01-20",
+   "target_date_min": "2026-12-31"
+  }
+ ],
+ "prev_manifest_sha256": "a42e8b51c192f6606a9951e7c473cea03bc06baa2f45aadb31586b3f93144714",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2026-12-22T11:40:02+09:00",
+ "server_git_head": "f52786c4db4bc33984c254870f30da7058de50d3",
+ "version": "seal-v1"
+}
