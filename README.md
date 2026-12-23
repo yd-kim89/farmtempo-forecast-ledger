@@ -98,3 +98,7 @@ target date in the batch has passed. Run `python3 verify.py` to check the hash c
 팜템포의 숫자를 믿지 않고 성적을 다시 계산하는 순서는 [`REVIEW.md`](REVIEW.md)에 있습니다.
 정답 가격은 `rebuild_truth.py` 로 aT 도매시장 공개 화면에서 직접 받아 대조할 수 있습니다.
 채점 규칙은 v1(`SCORING.md`, 정답=과녁일 이틀 뒤 값)과 v2(`SCORING_v2.md`, 정답=과녁일 7일 뒤 확정 값)를 모두 공개하며, 대외 인용은 v2 로 합니다. v2 를 만든 이유도 `SCORING_v2.md` 에 적었습니다.
+
+## 과거 재현 시험 (2026-12-23 추가)
+
+봉인 원장보다 표본이 큰 **과거 자료 시험 2건**(농넷 2024 대회 문제 재현 · 처음 보는 16품목 판정)의 자료·원래 스크립트·사전등록 문서·결과와 KAMIS 원천 대조 도구는 [`repro/`](repro/README.md)에 있습니다. 과거 재현은 사전등록 해시가 팜템포 내부에만 기록되어 있어, 봉인 원장과 달리 "결과 전에 냈다"는 제3자 증명은 없습니다.

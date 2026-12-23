@@ -1,0 +1,61 @@
+--- original_run_dacon_repro.py	2026-12-23 19:38:12
++++ run_R1_contest_repro.py	2026-12-23 19:38:26
+@@ -3,15 +3,16 @@
+ from pathlib import Path
+ import numpy as np, pandas as pd, torch
+ 
+-HERE = Path(__file__).parent
+-DOC = Path.home() / "Desktop/AgriYD/claudedocs/farmtempo_농넷대회_재현_사전등록_20261003.md"
+-OUT = Path.home() / "Desktop/AgriYD/claudedocs/farmtempo_농넷대회_재현_결과_20261003.json"
++ROOT = Path(__file__).resolve().parent.parent   # [재현판] 경로만 꾸러미 안으로
++HERE = ROOT / "out"; HERE.mkdir(exist_ok=True)
++DOC = ROOT / "prereg/R1_contest_repro_prereg_20261003.md"
++OUT = HERE / "R1_rerun.json"
+ SHA = hashlib.sha256(DOC.read_bytes()).hexdigest()
+ H = 3
+ Y0 = 2009
+ 
+ # ── 순 패널 ─────────────────────────────────────────────
+-D = pd.read_csv(HERE / "dacon_series.csv.gz", dtype={"date": str})
++D = pd.read_csv(ROOT / "data/contest10_series.csv.gz", dtype={"date": str})
+ D["date"] = pd.to_datetime(D["date"])
+ D = D.groupby(["series", "group", "date"], as_index=False)["price"].mean()   # 같은 날 여러 품종 → 평균
+ D["dek"] = (D.date.dt.year - Y0) * 36 + (D.date.dt.month - 1) * 3 + np.minimum((D.date.dt.day - 1) // 10, 2)
+@@ -62,7 +63,7 @@
+ # ── C: Chronos-2 ────────────────────────────────────────
+ from chronos import BaseChronosPipeline
+ dev = "mps" if torch.backends.mps.is_available() else "cpu"
+-pipe = BaseChronosPipeline.from_pretrained("amazon/chronos-2", device_map=dev)
++pipe = BaseChronosPipeline.from_pretrained("amazon/chronos-2", revision="29ec3766d36d6f73f0696f85560a422f50e8498c", device_map=dev)  # [재현판] 원 실행이 기록한 리비전 고정
+ try:
+     from huggingface_hub import model_info
+     revision = model_info("amazon/chronos-2").sha
+--- original_run_dacon_nw4.py	2026-12-23 19:38:12
++++ run_R2_new_items.py	2026-12-23 19:38:40
+@@ -3,20 +3,21 @@
+ import hashlib, itertools, json, os, sys, time
+ from pathlib import Path
+ import numpy as np, pandas as pd, torch
+-CD = Path.home() / "Desktop/AgriYD/claudedocs"; W4 = Path.home() / ".farmtempo/nw4"
+-DOC = CD / "farmtempo_NW4_품목성격별섞기_다른품목판정_사전등록_20261117.md"; OUT = CD / "farmtempo_NW4_결과_20261117.json"
++ROOT = Path(__file__).resolve().parent.parent   # [재현판] 경로만 꾸러미 안으로
++CD = ROOT / "out"; CD.mkdir(exist_ok=True); W4 = ROOT / "data"
++DOC = ROOT / "prereg/R2_new_items_prereg_20261117.md"; OUT = CD / "R2_rerun.json"
+ DRY = os.environ.get("NW4_DRY") == "1"
+ if DRY: OUT = W4 / "dry.json"
+ else:
+-    assert hashlib.sha256(DOC.read_bytes()).hexdigest() == DOC.with_suffix(".sha256").read_text().split()[0], "사전등록 sha 불일치"
++    assert hashlib.sha256(DOC.read_bytes()).hexdigest() == DOC.with_name(DOC.stem + ".sha256.recorded").read_text().split()[0], "사전등록 sha 불일치"
+     assert not OUT.exists(), "1회만"
+ H, Y0 = 3, 2009; REV = "29ec3766d36d6f73f0696f85560a422f50e8498c"
+ NDEK = (2026 - Y0 + 1) * 36; K_MAX = (2026 - Y0) * 36 + 9 * 3 + 2
+ dek = lambda d: (d.year - Y0) * 36 + (d.month - 1) * 3 + np.minimum((d.day - 1) // 10, 2)
+ yr = lambda k: Y0 + k // 36
+ SPLIT = json.load(open(W4 / "split.json"))
+-A = pd.read_csv(Path.home() / ".farmtempo/nw3/dacon_series_20261116.csv.gz", dtype={"date": str})[["series", "date", "price"]]; A["set"] = "contest"
+-B_ = pd.read_csv(W4 / "nw4_series.csv.gz", dtype={"date": str}); nm = B_.series.str.split("|").str[0]
++A = pd.read_csv(ROOT / "data/contest10_series.csv.gz", dtype={"date": str})[["series", "date", "price"]]; A["set"] = "contest"
++B_ = pd.read_csv(W4 / "new_items36_series.csv.gz", dtype={"date": str}); nm = B_.series.str.split("|").str[0]
+ B_["set"] = np.where(nm.isin(SPLIT["select"]), "select", np.where(nm.isin(SPLIT["judge"]), "judge", "x")); assert (B_["set"] != "x").all()
+ D = pd.concat([A, B_]); D["date"] = pd.to_datetime(D["date"]); D = D.groupby(["series", "set", "date"], as_index=False)["price"].mean()
+ D["dek"] = dek(D.date.dt)
