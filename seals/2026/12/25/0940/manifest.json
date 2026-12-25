@@ -1,0 +1,21 @@
+{
+ "files": [
+  {
+   "desc": "앱 화면 7일 예측(BEST)",
+   "file": "preds/2026/12/25/0940/screen7d.csv",
+   "issued_at_max": "2026-12-25T09:15",
+   "issued_at_min": "2026-12-25T09:15",
+   "ledger": "screen7d",
+   "ledger_prefix_changed": false,
+   "rows": 182,
+   "sha256": "80feb3587ca20e94a6612a144de05349748cf16332482d7ededdc8906bfc7361",
+   "target_date_max": "2026-12-31",
+   "target_date_min": "2026-12-25"
+  }
+ ],
+ "prev_manifest_sha256": "77dca588084a6029b9de15e5b29b83d50a616277227b68e63b3fca90232e4977",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2026-12-25T09:40:01+09:00",
+ "server_git_head": "5a115b2d3fff120558fa6b95bf3d54c6300c27db",
+ "version": "seal-v1"
+}
