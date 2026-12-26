@@ -1,0 +1,1401 @@
+{
+ "kind": "decide_ledger_issue",
+ "issue_date": "2026-12-16",
+ "issued_at": "2026-12-16T12:35:02+09:00",
+ "rule_version": "buy-or-wait-v1",
+ "rule": "판단 규칙 v1: 7일 뒤 범위의 중앙값이 오늘보다 5% 이상 낮고 세 예측 중 둘 이상이 하락이면 '1주 기다리기', 5% 이상 높고 둘 이상이 상승이면 '지금 사기', 그 밖은 '필요한 만큼만'(뚜렷한 방향 없음). 변동 주의가 켜졌거나 과거 성적이 약하면 '신호 약함'. 이 판단 규칙의 성과는 아직 검증 전입니다.",
+ "prereg": {
+  "registered_at": "2026-10-11",
+  "rule_version": "buy-or-wait-v1",
+  "judge_after": "2027-01-11 이후, 채점된 방향 판단(wait·buy_now) 60건 이상",
+  "primary": "방향 판단 1건당 평균 절감률(오늘가 대비 %)의 부트스트랩 95% 하한 > 0 이면 '도움 됨'",
+  "secondary": [
+   "방향 판단 중 절감액이 0보다 큰 비율",
+   "품목별 평균 절감률(품목 3건 미만은 보고만)",
+   "강도 normal 과 weak 의 차이(보고만)"
+  ],
+  "not_claimed": "판정 전에는 화면·대외 문장에 절감 숫자를 쓰지 않는다"
+ },
+ "indicators_sha256": "068703ee03c04a6fcce18b425bf4c447b7e59f5d376f5fc4cdb5e149dfb69788",
+ "code_sha256": {
+  "decide_router.py": "56cf3277aa45e5db7c712d9d06e641ad60fc3f17a68327d256b5f21004396f7c",
+  "decide_ledger.py": "394fb279bf69b24fb965510705866b1994cafa37df1daa716b3b24109f804d68"
+ },
+ "n": 62,
+ "decisions": [
+  {
+   "item": "감자",
+   "series_key": "감자|감자(전체)|상품",
+   "spcs": "감자(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 1851,
+   "target_date": "2026-12-22",
+   "median": 1887,
+   "low_80": 1793,
+   "high_80": 2051,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +2.0% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "감자",
+   "series_key": "감자|감자(전체)|중품",
+   "spcs": "감자(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 1395,
+   "target_date": "2026-12-22",
+   "median": 1412,
+   "low_80": 1355,
+   "high_80": 1491,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.2% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "고구마",
+   "series_key": "고구마|고구마(전체)|상품",
+   "spcs": "고구마(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 3486,
+   "target_date": "2026-12-22",
+   "median": 3509,
+   "low_80": 3394,
+   "high_80": 3628,
+   "votes": {
+    "up": 2,
+    "flat": 1,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +0.7% · 의견 상승 2·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "고구마",
+   "series_key": "고구마|고구마(전체)|중품",
+   "spcs": "고구마(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2682,
+   "target_date": "2026-12-22",
+   "median": 2691,
+   "low_80": 2610,
+   "high_80": 2776,
+   "votes": {
+    "up": 1,
+    "flat": 2,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +0.3% · 의견 상승 1·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "고구마",
+   "series_key": "고구마|밤|상품",
+   "spcs": "밤",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 3486,
+   "target_date": "2026-12-22",
+   "median": 3508,
+   "low_80": 3394,
+   "high_80": 3626,
+   "votes": {
+    "up": 2,
+    "flat": 1,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +0.6% · 의견 상승 2·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "고구마",
+   "series_key": "고구마|밤|중품",
+   "spcs": "밤",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2682,
+   "target_date": "2026-12-22",
+   "median": 2691,
+   "low_80": 2610,
+   "high_80": 2776,
+   "votes": {
+    "up": 1,
+    "flat": 2,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +0.3% · 의견 상승 1·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "깻잎",
+   "series_key": "깻잎|깻잎(전체)|상품",
+   "spcs": "깻잎(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 15460,
+   "target_date": "2026-12-22",
+   "median": 15939,
+   "low_80": 13394,
+   "high_80": 18597,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +3.1% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "대파",
+   "series_key": "대파|대파|상품",
+   "spcs": "대파",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2376,
+   "target_date": "2026-12-22",
+   "median": 2344,
+   "low_80": 2124,
+   "high_80": 2611,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.3% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "대파",
+   "series_key": "대파|대파|중품",
+   "spcs": "대파",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 1906,
+   "target_date": "2026-12-22",
+   "median": 1861,
+   "low_80": 1668,
+   "high_80": 2115,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -2.4% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "대파",
+   "series_key": "대파|쪽파|상품",
+   "spcs": "쪽파",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 5400,
+   "target_date": "2026-12-22",
+   "median": 5580,
+   "low_80": 4780,
+   "high_80": 6670,
+   "votes": {
+    "up": 1,
+    "flat": 1,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +3.3% · 의견 상승 1·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "대파",
+   "series_key": "대파|쪽파|중품",
+   "spcs": "쪽파",
+   "verdict": "buy_now",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 4076,
+   "target_date": "2026-12-22",
+   "median": 4302,
+   "low_80": 3602,
+   "high_80": 5285,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 5.5% 높고, 세 예측 중 2개가 상승입니다.",
+    "신호 약함: 과거 성적이 약합니다."
+   ]
+  },
+  {
+   "item": "대파",
+   "series_key": "대파|파(전체)|상품",
+   "spcs": "파(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 3888,
+   "target_date": "2026-12-22",
+   "median": 4007,
+   "low_80": 3542,
+   "high_80": 4576,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +3.1% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "대파",
+   "series_key": "대파|파(전체)|중품",
+   "spcs": "파(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2991,
+   "target_date": "2026-12-22",
+   "median": 3130,
+   "low_80": 2693,
+   "high_80": 3699,
+   "votes": {
+    "up": 2,
+    "flat": 1,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +4.7% · 의견 상승 2·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "마늘",
+   "series_key": "마늘|난지(대서)|상품",
+   "spcs": "난지(대서)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 5962,
+   "target_date": "2026-12-22",
+   "median": 5967,
+   "low_80": 5931,
+   "high_80": 6000,
+   "votes": {
+    "up": 0,
+    "flat": 3,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +0.1% · 의견 상승 0·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "마늘",
+   "series_key": "마늘|난지(대서)|중품",
+   "spcs": "난지(대서)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 4400,
+   "target_date": "2026-12-22",
+   "median": 4395,
+   "low_80": 4380,
+   "high_80": 4412,
+   "votes": {
+    "up": 0,
+    "flat": 3,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -0.1% · 의견 상승 0·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "마늘",
+   "series_key": "마늘|한지|상품",
+   "spcs": "한지",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 12600,
+   "target_date": "2026-12-22",
+   "median": 12587,
+   "low_80": 12462,
+   "high_80": 12692,
+   "votes": {
+    "up": 0,
+    "flat": 3,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -0.1% · 의견 상승 0·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "마늘",
+   "series_key": "마늘|한지|중품",
+   "spcs": "한지",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 8000,
+   "target_date": "2026-12-22",
+   "median": 7993,
+   "low_80": 7945,
+   "high_80": 8050,
+   "votes": {
+    "up": 0,
+    "flat": 3,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -0.1% · 의견 상승 0·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "무",
+   "series_key": "무|무(전체)|상품",
+   "spcs": "무(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 735,
+   "target_date": "2026-12-22",
+   "median": 732,
+   "low_80": 647,
+   "high_80": 823,
+   "votes": {
+    "up": 1,
+    "flat": 2,
+    "down": 0
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -0.4% · 의견 상승 1·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "무",
+   "series_key": "무|무(전체)|중품",
+   "spcs": "무(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 625,
+   "target_date": "2026-12-22",
+   "median": 619,
+   "low_80": 541,
+   "high_80": 696,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.0% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "미나리",
+   "series_key": "미나리|미나리|상품",
+   "spcs": "미나리",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 9394,
+   "target_date": "2026-12-22",
+   "median": 9220,
+   "low_80": 8278,
+   "high_80": 10083,
+   "votes": {
+    "up": 0,
+    "flat": 1,
+    "down": 2
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.8% · 의견 상승 0·하락 2 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "배",
+   "series_key": "배|배(전체)|상품",
+   "spcs": "배(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 4391,
+   "target_date": "2026-12-22",
+   "median": 4423,
+   "low_80": 4292,
+   "high_80": 4559,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +0.7% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "배",
+   "series_key": "배|배(전체)|중품",
+   "spcs": "배(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 3505,
+   "target_date": "2026-12-22",
+   "median": 3556,
+   "low_80": 3419,
+   "high_80": 3696,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.4% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "배",
+   "series_key": "배|신고|상품",
+   "spcs": "신고",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 4391,
+   "target_date": "2026-12-22",
+   "median": 4427,
+   "low_80": 4298,
+   "high_80": 4553,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +0.8% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "배",
+   "series_key": "배|신고|중품",
+   "spcs": "신고",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 3505,
+   "target_date": "2026-12-22",
+   "median": 3550,
+   "low_80": 3420,
+   "high_80": 3680,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.3% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "붉은고추",
+   "series_key": "붉은고추|붉은고추|상품",
+   "spcs": "붉은고추",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 6096,
+   "target_date": "2026-12-22",
+   "median": 5942,
+   "low_80": 5327,
+   "high_80": 6912,
+   "votes": {
+    "up": 0,
+    "flat": 1,
+    "down": 2
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -2.5% · 의견 상승 0·하락 2 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "사과",
+   "series_key": "사과|사과(전체)|상품",
+   "spcs": "사과(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 5982,
+   "target_date": "2026-12-22",
+   "median": 6078,
+   "low_80": 5882,
+   "high_80": 6312,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.6% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "사과",
+   "series_key": "사과|사과(전체)|중품",
+   "spcs": "사과(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 4952,
+   "target_date": "2026-12-22",
+   "median": 5038,
+   "low_80": 4859,
+   "high_80": 5228,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.7% · 의견 상승 3·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "상추",
+   "series_key": "상추|상추(전체)|상품",
+   "spcs": "상추(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 7691,
+   "target_date": "2026-12-22",
+   "median": 7244,
+   "low_80": 5289,
+   "high_80": 9471,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -5.8% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "상추",
+   "series_key": "상추|상추(전체)|중품",
+   "spcs": "상추(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 5192,
+   "target_date": "2026-12-22",
+   "median": 5095,
+   "low_80": 3923,
+   "high_80": 6460,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.9% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "상추",
+   "series_key": "상추|적|상품",
+   "spcs": "적",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 7600,
+   "target_date": "2026-12-22",
+   "median": 7229,
+   "low_80": 5404,
+   "high_80": 9332,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -4.9% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "상추",
+   "series_key": "상추|적|중품",
+   "spcs": "적",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 5200,
+   "target_date": "2026-12-22",
+   "median": 4844,
+   "low_80": 3797,
+   "high_80": 5999,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -6.8% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "상추",
+   "series_key": "상추|청|상품",
+   "spcs": "청",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 7781,
+   "target_date": "2026-12-22",
+   "median": 7222,
+   "low_80": 5097,
+   "high_80": 9727,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -7.2% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "상추",
+   "series_key": "상추|청|중품",
+   "spcs": "청",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 5183,
+   "target_date": "2026-12-22",
+   "median": 5031,
+   "low_80": 3746,
+   "high_80": 6578,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -2.9% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "생고추",
+   "series_key": "생고추|건고추(전체)|상품",
+   "spcs": "건고추(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 22607,
+   "target_date": "2026-12-22",
+   "median": 22588,
+   "low_80": 22489,
+   "high_80": 22687,
+   "votes": {
+    "up": 0,
+    "flat": 3,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -0.1% · 의견 상승 0·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "생고추",
+   "series_key": "생고추|건고추(전체)|중품",
+   "spcs": "건고추(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 21456,
+   "target_date": "2026-12-22",
+   "median": 21430,
+   "low_80": 21325,
+   "high_80": 21530,
+   "votes": {
+    "up": 0,
+    "flat": 3,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -0.1% · 의견 상승 0·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "생고추",
+   "series_key": "생고추|화건|상품",
+   "spcs": "화건",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 22607,
+   "target_date": "2026-12-22",
+   "median": 22591,
+   "low_80": 22499,
+   "high_80": 22670,
+   "votes": {
+    "up": 0,
+    "flat": 3,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -0.1% · 의견 상승 0·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "생고추",
+   "series_key": "생고추|화건|중품",
+   "spcs": "화건",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 21456,
+   "target_date": "2026-12-22",
+   "median": 21437,
+   "low_80": 21325,
+   "high_80": 21542,
+   "votes": {
+    "up": 0,
+    "flat": 3,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -0.1% · 의견 상승 0·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "시금치",
+   "series_key": "시금치|시금치(전체)|상품",
+   "spcs": "시금치(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 4680,
+   "target_date": "2026-12-22",
+   "median": 4630,
+   "low_80": 4203,
+   "high_80": 5145,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.1% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "시금치",
+   "series_key": "시금치|시금치(전체)|중품",
+   "spcs": "시금치(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 3581,
+   "target_date": "2026-12-22",
+   "median": 3526,
+   "low_80": 3170,
+   "high_80": 3924,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.5% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "시금치",
+   "series_key": "시금치|시금치|상품",
+   "spcs": "시금치",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 4680,
+   "target_date": "2026-12-22",
+   "median": 4629,
+   "low_80": 4202,
+   "high_80": 5143,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.1% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "시금치",
+   "series_key": "시금치|시금치|중품",
+   "spcs": "시금치",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 3581,
+   "target_date": "2026-12-22",
+   "median": 3526,
+   "low_80": 3169,
+   "high_80": 3923,
+   "votes": {
+    "up": 2,
+    "flat": 0,
+    "down": 1
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.5% · 의견 상승 2·하락 1 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "양파",
+   "series_key": "양파|양파(전체)|상품",
+   "spcs": "양파(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 1477,
+   "target_date": "2026-12-22",
+   "median": 1501,
+   "low_80": 1467,
+   "high_80": 1535,
+   "votes": {
+    "up": 2,
+    "flat": 1,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.6% · 의견 상승 2·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "양파",
+   "series_key": "양파|양파(전체)|중품",
+   "spcs": "양파(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 1199,
+   "target_date": "2026-12-22",
+   "median": 1221,
+   "low_80": 1186,
+   "high_80": 1253,
+   "votes": {
+    "up": 2,
+    "flat": 1,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.8% · 의견 상승 2·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "양파",
+   "series_key": "양파|양파|상품",
+   "spcs": "양파",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 1477,
+   "target_date": "2026-12-22",
+   "median": 1500,
+   "low_80": 1467,
+   "high_80": 1532,
+   "votes": {
+    "up": 2,
+    "flat": 1,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.5% · 의견 상승 2·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "양파",
+   "series_key": "양파|양파|중품",
+   "spcs": "양파",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 1199,
+   "target_date": "2026-12-22",
+   "median": 1219,
+   "low_80": 1185,
+   "high_80": 1250,
+   "votes": {
+    "up": 2,
+    "flat": 1,
+    "down": 0
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 +1.7% · 의견 상승 2·하락 0 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "오이",
+   "series_key": "오이|가시계통|상품",
+   "spcs": "가시계통",
+   "verdict": "wait",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 7030,
+   "target_date": "2026-12-22",
+   "median": 6648,
+   "low_80": 4721,
+   "high_80": 8695,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 5.4% 낮고, 세 예측 중 2개가 하락입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "오이",
+   "series_key": "오이|가시계통|중품",
+   "spcs": "가시계통",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 6030,
+   "target_date": "2026-12-22",
+   "median": 5769,
+   "low_80": 4006,
+   "high_80": 7767,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -4.3% · 의견 상승 1·하락 2 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "오이",
+   "series_key": "오이|오이(전체)|상품",
+   "spcs": "오이(전체)",
+   "verdict": "wait",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 7030,
+   "target_date": "2026-12-22",
+   "median": 6648,
+   "low_80": 4714,
+   "high_80": 8706,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 5.4% 낮고, 세 예측 중 2개가 하락입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "오이",
+   "series_key": "오이|오이(전체)|중품",
+   "spcs": "오이(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 6030,
+   "target_date": "2026-12-22",
+   "median": 5769,
+   "low_80": 4000,
+   "high_80": 7781,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -4.3% · 의견 상승 1·하락 2 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "토마토",
+   "series_key": "토마토|토마토(전체)|상품",
+   "spcs": "토마토(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2908,
+   "target_date": "2026-12-22",
+   "median": 2798,
+   "low_80": 2608,
+   "high_80": 2979,
+   "votes": {
+    "up": 0,
+    "flat": 0,
+    "down": 3
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -3.8% · 의견 상승 0·하락 3 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "토마토",
+   "series_key": "토마토|토마토(전체)|중품",
+   "spcs": "토마토(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2320,
+   "target_date": "2026-12-22",
+   "median": 2249,
+   "low_80": 2066,
+   "high_80": 2428,
+   "votes": {
+    "up": 0,
+    "flat": 0,
+    "down": 3
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -3.1% · 의견 상승 0·하락 3 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "토마토",
+   "series_key": "토마토|토마토|상품",
+   "spcs": "토마토",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2908,
+   "target_date": "2026-12-22",
+   "median": 2798,
+   "low_80": 2608,
+   "high_80": 2979,
+   "votes": {
+    "up": 0,
+    "flat": 0,
+    "down": 3
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -3.8% · 의견 상승 0·하락 3 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "토마토",
+   "series_key": "토마토|토마토|중품",
+   "spcs": "토마토",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2320,
+   "target_date": "2026-12-22",
+   "median": 2249,
+   "low_80": 2066,
+   "high_80": 2428,
+   "votes": {
+    "up": 0,
+    "flat": 0,
+    "down": 3
+   },
+   "caution": false,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -3.1% · 의견 상승 0·하락 3 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "파프리카",
+   "series_key": "파프리카|파프리카|상품",
+   "spcs": "파프리카",
+   "verdict": "buy_now",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 4912,
+   "target_date": "2026-12-22",
+   "median": 5170,
+   "low_80": 4518,
+   "high_80": 6183,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 5.3% 높고, 세 예측 중 3개가 상승입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "풋고추",
+   "series_key": "풋고추|꽈리고추|상품",
+   "spcs": "꽈리고추",
+   "verdict": "buy_now",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 10080,
+   "target_date": "2026-12-22",
+   "median": 10827,
+   "low_80": 8077,
+   "high_80": 12845,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 7.4% 높고, 세 예측 중 3개가 상승입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "피망",
+   "series_key": "피망|청|상품",
+   "spcs": "청",
+   "verdict": "buy_now",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 7836,
+   "target_date": "2026-12-22",
+   "median": 8489,
+   "low_80": 6352,
+   "high_80": 11264,
+   "votes": {
+    "up": 3,
+    "flat": 0,
+    "down": 0
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 8.3% 높고, 세 예측 중 3개가 상승입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "호박",
+   "series_key": "호박|애호박|상품",
+   "spcs": "애호박",
+   "verdict": "wait",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 1756,
+   "target_date": "2026-12-22",
+   "median": 1648,
+   "low_80": 1223,
+   "high_80": 2000,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 6.1% 낮고, 세 예측 중 2개가 하락입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "호박",
+   "series_key": "호박|애호박|중품",
+   "spcs": "애호박",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 1342,
+   "target_date": "2026-12-22",
+   "median": 1324,
+   "low_80": 996,
+   "high_80": 1644,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -1.3% · 의견 상승 1·하락 2 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  },
+  {
+   "item": "호박",
+   "series_key": "호박|쥬키니|상품",
+   "spcs": "쥬키니",
+   "verdict": "wait",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 5214,
+   "target_date": "2026-12-22",
+   "median": 4642,
+   "low_80": 3039,
+   "high_80": 6320,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 11.0% 낮고, 세 예측 중 2개가 하락입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "호박",
+   "series_key": "호박|쥬키니|중품",
+   "spcs": "쥬키니",
+   "verdict": "wait",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 4148,
+   "target_date": "2026-12-22",
+   "median": 3823,
+   "low_80": 2382,
+   "high_80": 5444,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 7.8% 낮고, 세 예측 중 2개가 하락입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "호박",
+   "series_key": "호박|호박(전체)|상품",
+   "spcs": "호박(전체)",
+   "verdict": "wait",
+   "strength": "weak",
+   "price_date": "2026-12-15",
+   "p0": 3485,
+   "target_date": "2026-12-22",
+   "median": 3196,
+   "low_80": 2146,
+   "high_80": 4254,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값이 오늘보다 8.3% 낮고, 세 예측 중 2개가 하락입니다.",
+    "신호 약함: 변동 주의가 켜져 있습니다."
+   ]
+  },
+  {
+   "item": "호박",
+   "series_key": "호박|호박(전체)|중품",
+   "spcs": "호박(전체)",
+   "verdict": "neutral",
+   "strength": null,
+   "price_date": "2026-12-15",
+   "p0": 2745,
+   "target_date": "2026-12-22",
+   "median": 2660,
+   "low_80": 1712,
+   "high_80": 3667,
+   "votes": {
+    "up": 1,
+    "flat": 0,
+    "down": 2
+   },
+   "caution": true,
+   "reasons": [
+    "7일 뒤 중앙값 변화 -3.1% · 의견 상승 1·하락 2 — 기준(±5%·2표)에 못 미치거나 갈립니다."
+   ]
+  }
+ ]
+}
