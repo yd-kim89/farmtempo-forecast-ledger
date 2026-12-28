@@ -1,0 +1,57 @@
+{
+ "files": [
+  {
+   "desc": "예측 공개 확대 A — 채소 2",
+   "file": "preds/2026/12/28/1140/extraA_veg2.csv",
+   "issued_at_max": "2026-12-28T10:42",
+   "issued_at_min": "2026-12-28T10:42",
+   "ledger": "extraA_veg2",
+   "ledger_prefix_changed": false,
+   "rows": 56,
+   "sha256": "5c6b0d8d5af86c07120960b4247c64c9961cff5ee3dfccf196cee22969ad5376",
+   "target_date_max": "2027-01-02",
+   "target_date_min": "2026-12-27"
+  },
+  {
+   "desc": "예측 공개 확대 A — 채소 3",
+   "file": "preds/2026/12/28/1140/extraA_veg3.csv",
+   "issued_at_max": "2026-12-28T10:52",
+   "issued_at_min": "2026-12-28T10:52",
+   "ledger": "extraA_veg3",
+   "ledger_prefix_changed": false,
+   "rows": 14,
+   "sha256": "048e3dab71a9bd36633527c3b607768d5f0712d1f4bb5147fd7b7cf5ae7e7095",
+   "target_date_max": "2027-01-02",
+   "target_date_min": "2026-12-27"
+  },
+  {
+   "desc": "예측 공개 확대 B — 1",
+   "file": "preds/2026/12/28/1140/extraB_1.csv",
+   "issued_at_max": "2026-12-28T11:14",
+   "issued_at_min": "2026-12-28T11:14",
+   "ledger": "extraB_1",
+   "ledger_prefix_changed": false,
+   "rows": 21,
+   "sha256": "2d29d20f6fcb0e5e8feb62c25e50682fcb0534b0e49cfee6f6a635fe35345c5c",
+   "target_date_max": "2027-01-02",
+   "target_date_min": "2026-12-27"
+  },
+  {
+   "desc": "예측 공개 확대 B — 2",
+   "file": "preds/2026/12/28/1140/extraB_2.csv",
+   "issued_at_max": "2026-12-28T11:24",
+   "issued_at_min": "2026-12-28T11:24",
+   "ledger": "extraB_2",
+   "ledger_prefix_changed": false,
+   "rows": 28,
+   "sha256": "9b36c190695d7cd0bb364d259c6e0a7270ac76fbbaa6a0bf5b03fb5d6856cce5",
+   "target_date_max": "2027-01-02",
+   "target_date_min": "2026-12-27"
+  }
+ ],
+ "prev_manifest_sha256": "bf68f5aa8648c3dba237abfc6fb3048ba7cfd6b8470cd10a331407529222ab44",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2026-12-28T11:40:01+09:00",
+ "server_git_head": "7a152887e69cab39310d820cc9f6c863c334a80c",
+ "version": "seal-v1"
+}
