@@ -1,0 +1,21 @@
+{
+ "files": [
+  {
+   "desc": "2주(8~14일) 앞(W2L, 사전등록 29f741cb, 판정 2027-04-15)",
+   "file": "preds/2026/12/31/2340/long/w2l.csv",
+   "issued_at_max": "2026-12-31T18:30",
+   "issued_at_min": "2026-12-31T18:30",
+   "ledger": "w2l",
+   "ledger_prefix_changed": false,
+   "rows": 312,
+   "sha256": "fc772ee82d67782079558eabbabe1ca2f4a9cd3391f6b9393a5758bd0fcd9344",
+   "target_date_max": "2027-01-13",
+   "target_date_min": "2026-12-31"
+  }
+ ],
+ "prev_manifest_sha256": "979307a067479657a1c7afea07dbbfd11f96de9f4c16a0db41b2e5c5314086c9",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2026-12-31T23:40:01+09:00",
+ "server_git_head": "2013bc452a5540a105e21bde132c1f6723cd4825",
+ "version": "seal-v1"
+}
