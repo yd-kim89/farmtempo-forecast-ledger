@@ -1,0 +1,21 @@
+{
+ "files": [
+  {
+   "desc": "템포 기준 가격 주간 값(tempo-ref-v1, 값이 바뀌면 revision 줄 추가)",
+   "file": "preds/2027/01/01/1557/tempo_ref.csv",
+   "issued_at_max": "2027-01-01T15:56:14+09:00",
+   "issued_at_min": "2027-01-01T15:56:14+09:00",
+   "ledger": "tempo_ref",
+   "ledger_prefix_changed": false,
+   "rows": 52,
+   "sha256": "8e7de9953aa482d0cfae8c2ca0848b9eb73ac5edd54afe2a3d64486c34d217f4",
+   "target_date_max": "2026-12-26",
+   "target_date_min": "2026-12-19"
+  }
+ ],
+ "prev_manifest_sha256": "c3bca79ca950bed72e60a62d667877bf05d7ae33c65753db711e9de67faf80b2",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2027-01-01T15:57:19+09:00",
+ "server_git_head": "a7e55c6cfa7f4430690fda178bd8edfeefe01185",
+ "version": "seal-v1"
+}
