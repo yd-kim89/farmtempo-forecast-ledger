@@ -1,0 +1,21 @@
+{
+ "files": [
+  {
+   "desc": "템포 기준 가격 자료 충분성(suff-v1, 거래일·주간 물량 대 평소)",
+   "file": "preds/2027/01/01/1620/tempo_ref_suff.csv",
+   "issued_at_max": "2027-01-01T16:18:57+09:00",
+   "issued_at_min": "2027-01-01T16:18:57+09:00",
+   "ledger": "tempo_ref_suff",
+   "ledger_prefix_changed": false,
+   "rows": 52,
+   "sha256": "9ca2f0b0fd1ac1941d802c9cefb67cca59d4e6b13d84c92fdeb40055cab528d9",
+   "target_date_max": "2026-12-26",
+   "target_date_min": "2026-12-19"
+  }
+ ],
+ "prev_manifest_sha256": "cb83b15ec65112ef557b66e8b0ead8c0d94e3f037e06b7f6b6b5a57c6fd3823a",
+ "reveal_rule": "각 파일 본문은 target_date_max 가 지난(KST) 뒤 같은 경로로 공개",
+ "sealed_at": "2027-01-01T16:20:22+09:00",
+ "server_git_head": "60fcf47c08a03467ab6965154e4941f354e10e99",
+ "version": "seal-v1"
+}
